@@ -1,0 +1,46 @@
+# FarmOS Git Ignore Configurations
+
+# Exclude compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.bin
+*.elf
+*.hex
+
+# Build directories
+build/
+out/
+bin/
+obj/
+/CMakeCache.txt
+/CMakeFiles/
+/CMakeSupport/
+/Makefile
+/cmake_install.cmake
+
+# Dependency managers & third-party libraries (extremely large)
+vcpkg/
+lib/
+
+# Local logs and runtime state
+logs/
+*.log
+kts_crash_report.json
+
+# IDE / Editor configuration folders
+.vscode/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+
+# OS temporary metadata
+Thumbs.db
+.DS_Store
+Desktop.ini

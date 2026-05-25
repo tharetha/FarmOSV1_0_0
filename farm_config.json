@@ -1,0 +1,26 @@
+{
+  "node_auth_key": "my_secret_farm_key_123",
+  "ui_password": "admin",
+  "scopes": {
+    "Garden": {
+      "sections": {
+        "Tomato_Field_1": {
+          "item_type": "Roma_Tomato",
+          "age_days": 45
+        },
+        "Greenhouse_A": {
+          "item_type": "Lettuce",
+          "age_days": 12
+        }
+      }
+    },
+    "Poultry": {
+      "sections": {
+        "Broiler_House_A": {
+          "item_type": "Broiler_Chicken",
+          "age_days": 21
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "Roma_Tomato": {
+        "min_moisture": 35.0,
+        "max_moisture": 80.0,
+        "min_temp": 15.0,
+        "max_temp": 38.0
+    },
+    "Lettuce": {
+        "min_moisture": 50.0,
+        "max_moisture": 90.0,
+        "min_temp": 5.0,
+        "max_temp": 30.0
+    },
+    "Broiler_Chicken": {
+        "min_water_level": 20.0,
+        "min_temp": 20.0,
+        "max_temp": 32.0,
+        "max_ammonia": 25.0
+    }
+}
